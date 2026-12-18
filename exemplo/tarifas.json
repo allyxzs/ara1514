@@ -1,0 +1,47 @@
+{
+  "reference_date": "2026-12-18",
+  "fees": [
+    {
+      "date": "2026-11-03",
+      "description": "Monthly account package",
+      "amount": 29.9,
+      "category": "package",
+      "expected": true
+    },
+    {
+      "date": "2026-11-03",
+      "description": "Monthly account package",
+      "amount": 29.9,
+      "category": "package",
+      "expected": true
+    },
+    {
+      "date": "2026-11-14",
+      "description": "Overdraft interest",
+      "amount": 87.45,
+      "category": "interest",
+      "expected": false
+    },
+    {
+      "date": "2026-11-20",
+      "description": "Card annuity",
+      "amount": 45.0,
+      "category": "card",
+      "expected": true
+    },
+    {
+      "date": "2026-12-02",
+      "description": "SMS alerts",
+      "amount": 9.9,
+      "category": "alerts",
+      "expected": false
+    },
+    {
+      "date": "2026-12-09",
+      "description": "Wire transfer fee",
+      "amount": 12.5,
+      "category": "transfer",
+      "expected": true
+    }
+  ]
+}
